@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1664" height="936" viewBox="0 0 1664 936" preserveAspectRatio="xMidYMid meet">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#16161F"/>
+    <stop offset=".5" stop-color="#111119"/>
+    <stop offset="1" stop-color="#0C0C14"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1C1C29" stop-opacity=".92"/>
+    <stop offset="1" stop-color="#13131C" stop-opacity=".96"/>
+  </linearGradient>
+  <linearGradient id="panelV" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#221833" stop-opacity=".94"/>
+    <stop offset="1" stop-color="#13131C" stop-opacity=".97"/>
+  </linearGradient>
+  <linearGradient id="panelB" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#12202B" stop-opacity=".94"/>
+    <stop offset="1" stop-color="#13131C" stop-opacity=".97"/>
+  </linearGradient>
+  <linearGradient id="panelP" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#251331" stop-opacity=".94"/>
+    <stop offset="1" stop-color="#13131C" stop-opacity=".97"/>
+  </linearGradient>
+  <linearGradient id="panelY" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#262313" stop-opacity=".94"/>
+    <stop offset="1" stop-color="#13131C" stop-opacity=".97"/>
+  </linearGradient>
+
+  <radialGradient id="glowV" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#8B35FF" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#8B35FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#00D9FF" stop-opacity=".13"/>
+    <stop offset="1" stop-color="#00D9FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowP" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#D500F9" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#D500F9" stop-opacity="0"/>
+  </radialGradient>
+
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+    <path d="M44 0H0V44" fill="none" stroke="#7A6AFF" stroke-opacity=".05"/>
+    <circle cx="0" cy="0" r="1" fill="#00D9FF" opacity=".14"/>
+  </pattern>
+
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="tinyGlow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="1.8"/>
+  </filter>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="18"/>
+  </filter>
+</defs>
+<rect width="1664" height="936" fill="url(#bg)"/>
+<rect width="1664" height="936" fill="url(#grid)">
+  <animateTransform attributeName="transform" type="translate"
+    values="0 0;44 44;0 0" dur="22s" repeatCount="indefinite"/>
+</rect>
+<ellipse cx="499" cy="210" rx="520" ry="280" fill="url(#glowP)" filter="url(#softGlow)">
+  <animate attributeName="opacity" values=".65;1;.65" dur="9s" repeatCount="indefinite"/>
+</ellipse>
+<ellipse cx="1198" cy="760" rx="480" ry="260" fill="url(#glowV)" filter="url(#softGlow)">
+  <animate attributeName="opacity" values=".5;.85;.5" dur="11s" repeatCount="indefinite"/>
+</ellipse>
+<g fill="#00D9FF" filter="url(#tinyGlow)">
+  <circle cx="240" cy="150" r="1.6" opacity=".5"><animate attributeName="cy" values="150;132;150" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="1420" cy="180" r="1.4" opacity=".4"><animate attributeName="cy" values="180;196;180" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="480" cy="820" r="1.5" opacity=".35"><animate attributeName="cy" values="820;806;820" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="1180" cy="840" r="1.3" opacity=".4"><animate attributeName="cy" values="840;856;840" dur="6.5s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <text x="832" y="70" fill="#D500F9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="5" opacity=".9">
+    03 // PERSONAL LEARNING
+    <animate attributeName="opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/>
+  </text>
+  <text x="832" y="116" fill="#F2F2FA" font-size="44" font-weight="800" letter-spacing="1">DEVELOPMENT JOURNEY</text>
+  <text x="832" y="150" fill="#63637F" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3">PERSONAL LEARNING / NO FORMAL WORK EXPERIENCE / CONTINUOUS GROWTH</text>
+  <rect x="662" y="172" width="340" height="1.5" fill="#D500F9" opacity=".55">
+    <animate attributeName="width" values="240;420;240" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="712;622;712" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<line x1="180" y1="650" x2="1484" y2="650" stroke="#D500F9" stroke-opacity=".28" stroke-width="2"/><line x1="180" y1="650" x2="1484" y2="650" stroke="#D500F9" stroke-width="1.6" stroke-dasharray="6 18" filter="url(#tinyGlow)"><animate attributeName="stroke-dashoffset" values="0;-192" dur="6s" repeatCount="indefinite"/></line><line x1="832" y1="560" x2="832" y2="650" stroke="#00D9FF" stroke-width="1.2" stroke-opacity=".55" stroke-dasharray="3 5"/><g transform="translate(512 230)"><rect width="640" height="330" rx="14" fill="url(#panelB)" stroke="#00D9FF" stroke-opacity=".32"/><path d="M0 11 V0 H11 M627 0 H638 V11 M638 317 V328 H627 M11 328 H0 V317" fill="none" stroke="#00D9FF" stroke-width="1.5" stroke-opacity="0.5"/><rect x="20" y="18" width="138" height="26" rx="7" fill="#111119" fill-opacity=".6" stroke="#00D9FF" stroke-opacity=".5"/><text x="89" y="35" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00D9FF">ONGOING</text><rect x="524" y="18" width="96" height="26" rx="7" fill="#111119" fill-opacity=".6" stroke="#00D9FF" stroke-opacity=".5"/><text x="572" y="35" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#00D9FF">LEARNING</text><text x="24" y="88" fill="#F2F2FA" font-size="25" font-weight="800">Frontend Development Learner</text><text x="24" y="116" fill="#A9A9C4" font-size="15">Self-directed learning</text><text x="24" y="140" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#63637F">[ Tehran, Iran ]</text><line x1="24" y1="158" x2="616" y2="158" stroke="#26263A" stroke-width="1"/><circle cx="32" cy="186" r="2.5" fill="#00D9FF"/><text x="46" y="190" fill="#A9A9C4" font-size="14">Learning HTML and CSS for website development</text><circle cx="32" cy="220" r="2.5" fill="#00D9FF"/><text x="46" y="224" fill="#A9A9C4" font-size="14">Working with Python, Git and GitHub</text><circle cx="32" cy="254" r="2.5" fill="#00D9FF"/><text x="46" y="258" fill="#A9A9C4" font-size="14">Exploring frontend development and AI</text><line x1="24" y1="308" x2="616" y2="308" stroke="#26263A" stroke-width=".8"/><circle cx="612" cy="319" r="4" fill="#00D9FF" filter="url(#tinyGlow)"><animate attributeName="r" values="2;6;2" dur="2.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".45;1;.45" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></circle></g><circle cx="832" cy="650" r="10" fill="#111119" stroke="#FFE500" stroke-width="2"/><circle cx="832" cy="650" r="3" fill="#FFE500" filter="url(#tinyGlow)"/><text x="832" y="684" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#FFE500">CURRENT LEARNING PATH</text><g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#63637F" letter-spacing="3" opacity=".85" text-anchor="middle">
+  <circle cx="434" cy="912" r="2" fill="#D500F9"/>
+  <text x="832" y="916">NO FORMAL EMPLOYMENT HISTORY // BUILDING SKILLS THROUGH STUDY &amp; PRACTICE</text>
+  <circle cx="1230" cy="912" r="2" fill="#D500F9"/>
+</g>
+</svg>

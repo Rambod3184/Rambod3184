@@ -1,0 +1,102 @@
+{
+  "terminal_id": "rambod@github",
+  "name": "Rambod Daraei",
+  "role": "Frontend Developer",
+  "origin": "Tehran, Iran",
+  "education": "Associate Degree | Computer Studies",
+  "current": "Associate Degree Student | In Progress",
+  "focus": "Website Development | Frontend | AI",
+  "experience": "Independent Learning | Skill Development",
+  "languages": "HTML5 | CSS3 | Python",
+  "frontend": "HTML5 | CSS3",
+  "backend": "Python",
+  "database": "Git | GitHub",
+  "infra": "Web Development | Artificial Intelligence",
+  "email": "ramboddraei3184@gmail.com",
+  "telegram": "@RAMBOD3184",
+  "linkedin": "",
+  "github_username": "Rambod3184",
+  "website": "",
+  "_meta": {
+    "purpose": "Source-of-truth for Rambod Daraei's public GitHub profile. Contains only details supplied or confirmed by the profile owner.",
+    "build_order": [
+      "python build_profile.py",
+      "python scripts/fix_alignment.py",
+      "python scripts/build_sections.py"
+    ]
+  },
+  "skills": {
+    "Frontend": [
+      "HTML5",
+      "CSS3"
+    ],
+    "Programming": [
+      "Python"
+    ],
+    "Version Control": [
+      "Git",
+      "GitHub"
+    ],
+    "Areas of Interest": [
+      "Website Development",
+      "Frontend Development",
+      "Artificial Intelligence"
+    ]
+  },
+  "career": [],
+  "education_records": [
+    {
+      "degree": "Associate Degree",
+      "field": "Computer Studies",
+      "city": "Tehran, Iran",
+      "period": "In progress",
+      "status": "Currently studying"
+    }
+  ],
+  "languages_spoken": [
+    {
+      "name": "Persian",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Intermediate"
+    }
+  ],
+  "skill_tags": [
+    "HTML5",
+    "CSS3",
+    "Python",
+    "Git",
+    "GitHub",
+    "Frontend Development",
+    "AI Interest"
+  ],
+  "contacts": [
+    {
+      "key": "EMAIL",
+      "value": "ramboddraei3184@gmail.com"
+    },
+    {
+      "key": "TELEGRAM",
+      "value": "@RAMBOD3184"
+    },
+    {
+      "key": "GITHUB",
+      "value": "Rambod3184"
+    }
+  ],
+  "development_journey": [
+    {
+      "role": "Frontend Development Learner",
+      "context": "Self-directed learning",
+      "location": "Tehran, Iran",
+      "status": "Ongoing",
+      "activities": [
+        "Learning HTML and CSS for website development",
+        "Practicing Python, Git and GitHub",
+        "Exploring frontend development and artificial intelligence"
+      ]
+    }
+  ]
+}
